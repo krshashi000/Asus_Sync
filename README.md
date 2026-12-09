@@ -121,6 +121,4 @@ After stopping the script, reopen G-Helper (or Armoury Crate) and select your us
 
 This project is not affiliated with or endorsed by ASUS. It sends lighting commands to the system driver; use it at your own risk. No warranty is provided.
 
-## License
 
-MIT. Add a `LICENSE` file to your repository to apply it.
